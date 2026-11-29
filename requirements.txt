@@ -1,7 +1,0 @@
-streamlit
-streamlit-folium
-folium
-requests
-python-dotenv
-pillow
-pytest
