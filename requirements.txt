@@ -1,0 +1,7 @@
+streamlit>=1.40,<2.0
+streamlit-folium
+folium
+requests
+python-dotenv
+pillow
+pytest
